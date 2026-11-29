@@ -5,13 +5,13 @@
 	default_quest_shape: ""
 	filename: "halloween_2026"
 	group: "4AEECD5B848DA3A1"
-	hide_quest_until_deps_complete: true
 	icon: "concatenationcore:blood_pumpkin"
 	id: "603B7ADC4EC528C2"
 	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["0F3237156DE95B07"]
 			description: [
 				"&fI have arrived in this strange land of Red Barar, a lively place filled with vampires... oh sorry, Sanguines, as they refer to themselves. Vampires are only artificial sanguines. I've come here in search of this Moon Cult who seem to have knowledge over the Moon Pathway. At least I acquired my Temperance card a while ago."
 				""

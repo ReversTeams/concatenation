@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = welcomescreen_update
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1792342733631
+  last_edited_time = 1795914460919
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:3fa4e0d2-0437-4aa2-be61-969d4b86aa35-1792342186716] = [groups:][instances:]
+  [loading_requirement_container_meta:b0f6c1d1-0518-4e84-8e12-e515b7abb440-1795914149798] = [groups:][instances:]
 }
 
 menu_background {
@@ -279,7 +279,7 @@ element {
 }
 
 element {
-  source = [source:local]/config/fancymenu/assets/event-titles/halloween2026.png
+  source = [source:local]/config/fancymenu/assets/concatenationtitle.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -327,7 +327,7 @@ element {
 }
 
 element {
-  source = [source:local]/config/fancymenu/assets/event-titles/halloween2026.png
+  source = [source:local]/config/fancymenu/assets/concatenationtitle.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -503,7 +503,7 @@ element {
 
 element {
   interactable = true
-  source = Halloween 2026 Event. Content from Vanilla 1.21.9, 1.21.11 and 26.3 backported. Various fixes. Anomalous ore now sometimes spawns in craters. Added trash cans.
+  source = Many performane and quality of life additions. New giant swords for copper and netherite. Revamped mobs eating crops.
   source_mode = direct
   shadow = true
   scale = 0.5
@@ -576,7 +576,7 @@ element {
 
 element {
   interactable = true
-  source = 10/18/2026 - v1.6.0%n%09/20/2026 - v1.5.9%n%08/26/2026 - v1.5.8%n%07/17/2026 - v1.5.7%n%07/03/2026 - v1.5.6%n%06/14/2026 - v1.5.5%n%05/27/2026 - v1.5.4%n%05/09/2026 - v1.5.3%n%04/05/2026 - v1.5.2%n%03/20/2026 - v1.5.1%n%03/16/2026 - v1.5.0 "End of Perdition"%n%02/20/2026 - v1.4.5-3%n%02/09/2026 - v1.4.5 "Bounty Board"%n%01/17/2026 - v1.4.4 "Sorting and Sorties"%n%01/05/2026 - v1.4.3 "Chariots and Cups"%n%12/24/2025 - v1.4.2-3%n%12/24/2025 - v1.4.2 "Refractive Pentacles"%n%12/16/2025 - v1.4.1%n%12/02/2025 - v1.4.0 "Refractive Ratcheting"%n%11/25/2025 - v1.3.5%n%11/25/2025 - v1.3.4 "Death"%n%11/11/2025 - v1.3.3 "Cogent Purgatory"%n%11/07/2025 - v1.3.2%n%11/04/2025 - v1.3.1%n%10/30/2025 - v1.3.0 "Prudent Prerogative"%n%%n%10/25/2025 - v1.2.3 "The Empress"%n%10/19/2025 - v1.2.2%n%10/15/2025 - v1.2.1 "Door of Dis"%n%10/11/2025 - v1.2.0-1%n%10/11/2025 - v1.2.0 "Gate to Perdition"%n%10/07/2025 - v1.1.3-1%n%10/07/2025 - v1.1.3%n%10/05/2025 - v1.1.2%n%10/05/2025 - v1.1.1 "World Devourer"%n%09/30/2025 - v1.1.0-2 "Occult Calling"%n%09/28/2025 - v1.1.0-1 "Hand of Wands"%n%9/25/2025 - v1.0.19 "Future of Creation"%n%9/23/2025 - v1.0.18 "The World"%n%?/?/2025 - v1.0.17%n%9/8/2025 - v1.0.16
+  source = 11/28/2026 - v1.6.1%n%10/18/2026 - v1.6.0%n%09/20/2026 - v1.5.9%n%08/26/2026 - v1.5.8%n%07/17/2026 - v1.5.7%n%07/03/2026 - v1.5.6%n%06/14/2026 - v1.5.5%n%05/27/2026 - v1.5.4%n%05/09/2026 - v1.5.3%n%04/05/2026 - v1.5.2%n%03/20/2026 - v1.5.1%n%03/16/2026 - v1.5.0 "End of Perdition"%n%02/20/2026 - v1.4.5-3%n%02/09/2026 - v1.4.5 "Bounty Board"%n%01/17/2026 - v1.4.4 "Sorting and Sorties"%n%01/05/2026 - v1.4.3 "Chariots and Cups"%n%12/24/2025 - v1.4.2-3%n%12/24/2025 - v1.4.2 "Refractive Pentacles"%n%12/16/2025 - v1.4.1%n%12/02/2025 - v1.4.0 "Refractive Ratcheting"%n%11/25/2025 - v1.3.5%n%11/25/2025 - v1.3.4 "Death"%n%11/11/2025 - v1.3.3 "Cogent Purgatory"%n%11/07/2025 - v1.3.2%n%11/04/2025 - v1.3.1%n%10/30/2025 - v1.3.0 "Prudent Prerogative"%n%%n%10/25/2025 - v1.2.3 "The Empress"%n%10/19/2025 - v1.2.2%n%10/15/2025 - v1.2.1 "Door of Dis"%n%10/11/2025 - v1.2.0-1%n%10/11/2025 - v1.2.0 "Gate to Perdition"%n%10/07/2025 - v1.1.3-1%n%10/07/2025 - v1.1.3%n%10/05/2025 - v1.1.2%n%10/05/2025 - v1.1.1 "World Devourer"%n%09/30/2025 - v1.1.0-2 "Occult Calling"%n%09/28/2025 - v1.1.0-1 "Hand of Wands"%n%9/25/2025 - v1.0.19 "Future of Creation"%n%9/23/2025 - v1.0.18 "The World"%n%?/?/2025 - v1.0.17%n%9/8/2025 - v1.0.16
   source_mode = direct
   shadow = true
   scale = 0.5
@@ -649,7 +649,7 @@ element {
 
 element {
   interactable = true
-  source = The Blood Festival is now opened! Collect as much blood as you can! Redeem rewards! Curse pumpkins into blood pumpkins and defend them to your last dying breath!
+  source = No current active event.
   source_mode = direct
   shadow = true
   scale = 0.5
@@ -763,7 +763,7 @@ element {
   anchor_point = element
   anchor_point_element = 3c066181-ca3b-4120-b3e5-94f68f59dde4-1761669402719
   x = 39
-  y = 51
+  y = 53
   width = 92
   height = 22
   stretch_x = false
@@ -960,10 +960,10 @@ element {
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 66c4175f-48b0-4342-aec8-16e861606797-1762833979045
-  x = -94
-  y = 32
-  width = 92
-  height = 22
+  x = -85
+  y = 31
+  width = 83
+  height = 19
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -1026,10 +1026,10 @@ element {
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 66c4175f-48b0-4342-aec8-16e861606797-1762833979045
-  x = -94
-  y = 0
-  width = 92
-  height = 22
+  x = -85
+  y = 9
+  width = 83
+  height = 19
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -1047,7 +1047,7 @@ element {
   advanced_rotation_mode = false
   vertical_tilt_degrees = 0.0
   advanced_vertical_tilt_mode = false
-  horizontal_tilt_degrees = 0.0
+  horizontal_tilt_degrees = 0.2
   advanced_horizontal_tilt_mode = false
 }
 
@@ -1092,10 +1092,76 @@ element {
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = 66c4175f-48b0-4342-aec8-16e861606797-1762833979045
-  x = -94
+  x = -85
+  y = -11
+  width = 83
+  height = 19
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d4e4a9e3-2aaf-4cf5-b565-760b6f1dfca4-1770699129305
+  [loading_requirement_container_meta:d4e4a9e3-2aaf-4cf5-b565-760b6f1dfca4-1770699129305] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = -0.4
+  advanced_horizontal_tilt_mode = false
+}
+
+element {
+  button_element_executable_block_identifier = efb0e95f-7462-421b-8b15-c2c2245d8c4f-1770699129305
+  [executable_action_instance:bcf99700-aafc-49e5-8338-f493bcaa0967-1792342718548][action_type:openlink] = https://revers.fandom.com/wiki/First_Anniversary_(Concatenation)
+  [executable_block:efb0e95f-7462-421b-8b15-c2c2245d8c4f-1770699129305][type:generic] = [executables:bcf99700-aafc-49e5-8338-f493bcaa0967-1792342718548;]
+  backgroundnormal = [source:local]/config/fancymenu/assets/event-titles/halloween2026.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/event-titles/hover/halloween2026-hover.png
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = 
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 5fe85fcb-2f61-47bd-aec1-4e8c9581aa56-1770699129305
+  [loading_requirement_container_meta:5fe85fcb-2f61-47bd-aec1-4e8c9581aa56-1770699129305] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  element_type = custom_button
+  instance_identifier = 99e415a8-eba8-494f-90c5-805a60c7078e-1795914223860
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 2560
+  auto_sizing_base_screen_height = 1480
+  sticky_anchor = false
+  anchor_point = element
+  anchor_point_element = 66c4175f-48b0-4342-aec8-16e861606797-1762833979045
+  x = -85
   y = -32
-  width = 92
-  height = 22
+  width = 83
+  height = 19
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
