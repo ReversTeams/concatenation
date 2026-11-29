@@ -11,6 +11,14 @@
     "desc:": "Disables saving of protochunks(not fully generated chunks) to reduce saving lag. Default: true",
     "disableProtoSave": true
   },
+  "detectBrokenPOIs": {
+    "desc:": "Detects broken POI locations and fixes them. Recommended to use when using disableProtoSave, as it can leave behind broken POIs when changing world generation on an existing world(e.g. removing a biome mod). Default: true",
+    "detectBrokenPOIs": true
+  },
+  "logPOIRepair": {
+    "desc:": "Detects broken POI locations and fixes them. DisableProtoSave can leave behind broken POIs when changing world generation on an existing world(e.g. removing a biome mod). Default: true",
+    "logPOIRepair": true
+  },
   "debugLogging": {
     "desc:": "Enables debug logging of how many chunks got saved in a tick. default: false",
     "debugLogging": false
