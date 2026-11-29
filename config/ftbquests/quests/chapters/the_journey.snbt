@@ -16,15 +16,19 @@
 			y: 1.5d
 		}
 		{
+			entity_vis_cycle_seconds: 0.0f
 			entity_vis_enabled: true
 			entity_vis_entity: "strangematter:energetic_rift"
 			entity_vis_idle_mode: "USE_GLOBAL"
 			entity_vis_offset_x: 0.0f
 			entity_vis_offset_y: 0.0f
 			entity_vis_rotation: 0.0f
-			entity_vis_silhouette: false
-			entity_vis_size: 1.0f
+			entity_vis_silhouette_mode: "NONE"
+			entity_vis_size: 5.0f
+			entity_vis_slim_arms: false
 			entity_vis_spin_mode: "USE_GLOBAL"
+			entity_vis_tag_cycle_mode: "USE_GLOBAL"
+			entity_vis_use_as_quest_icon: false
 			entity_vis_walk_mode: "USE_GLOBAL"
 			height: 1.0d
 			image: ""
@@ -34,15 +38,19 @@
 			y: -24.0d
 		}
 		{
+			entity_vis_cycle_seconds: 0.0f
 			entity_vis_enabled: true
 			entity_vis_entity: "strangematter:gravity_anomaly"
 			entity_vis_idle_mode: "USE_GLOBAL"
 			entity_vis_offset_x: 0.0f
 			entity_vis_offset_y: 0.0f
 			entity_vis_rotation: 0.0f
-			entity_vis_silhouette: false
-			entity_vis_size: 1.0f
+			entity_vis_silhouette_mode: "NONE"
+			entity_vis_size: 5.0f
+			entity_vis_slim_arms: false
 			entity_vis_spin_mode: "USE_GLOBAL"
+			entity_vis_tag_cycle_mode: "USE_GLOBAL"
+			entity_vis_use_as_quest_icon: false
 			entity_vis_walk_mode: "USE_GLOBAL"
 			height: 1.0d
 			image: ""
@@ -52,15 +60,19 @@
 			y: -29.0d
 		}
 		{
+			entity_vis_cycle_seconds: 0.0f
 			entity_vis_enabled: true
 			entity_vis_entity: "strangematter:echoing_shadow"
 			entity_vis_idle_mode: "USE_GLOBAL"
 			entity_vis_offset_x: 0.0f
 			entity_vis_offset_y: 0.0f
 			entity_vis_rotation: 0.0f
-			entity_vis_silhouette: false
-			entity_vis_size: 1.0f
+			entity_vis_silhouette_mode: "NONE"
+			entity_vis_size: 5.0f
+			entity_vis_slim_arms: false
 			entity_vis_spin_mode: "USE_GLOBAL"
+			entity_vis_tag_cycle_mode: "USE_GLOBAL"
+			entity_vis_use_as_quest_icon: false
 			entity_vis_walk_mode: "USE_GLOBAL"
 			height: 1.0d
 			image: ""
@@ -19471,7 +19483,7 @@
 				"{@pagebreak}"
 				"The megatorch helps to keep Nightmare Stalkers away, but is not infallible."
 			]
-			entity_vis_size: 1.0f
+			entity_vis_size: 1.5f
 			id: "64655F5EE797B52B"
 			rewards: [
 				{
@@ -19492,6 +19504,7 @@
 				advancement: "born_in_chaos_v1:fighting_nightmares"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:nightmare_stalker"
 					idle_mode: "USE_GLOBAL"
@@ -19500,7 +19513,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 0b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -27268,13 +27283,17 @@
 			tasks: [{
 				entity: "the_deep_void:fool_eater"
 				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
 				entity_vis_idle_mode: "USE_GLOBAL"
 				entity_vis_offset_x: 0.0f
 				entity_vis_offset_y: 0.0f
 				entity_vis_rotation: 0.0f
 				entity_vis_silhouette_mode: "NONE"
 				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
 				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
 				entity_vis_use_as_quest_icon: false
 				entity_vis_walk_mode: "USE_GLOBAL"
 				id: "13E1CE5807321E49"
@@ -29603,7 +29622,7 @@
 				""
 				"Experienced mages and fighters will have no issue dispatching these small lords, with a greater emphasis on ranged attacks."
 			]
-			entity_vis_size: 1.0f
+			entity_vis_size: 1.5f
 			hide_dependency_lines: true
 			id: "7792C9C4083B5E66"
 			rewards: [
@@ -29623,6 +29642,7 @@
 				advancement: "born_in_chaos_v1:horror_underthe_mantle"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:lifestealer_true_form"
 					idle_mode: "USE_GLOBAL"
@@ -29631,7 +29651,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 0b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -29650,7 +29672,23 @@
 				""
 				"It has several ranged and magical attacks."
 			]
-			entity_vis_size: 1.0f
+			entity_vis_size: 1.5f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 0b
+				entity: "minecraft:pig"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 2.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
 			hide_dependency_lines: true
 			id: "331B463F56B12F4C"
 			rewards: [
@@ -29670,6 +29708,7 @@
 				advancement: "born_in_chaos_v1:dark_creator"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:missioner"
 					idle_mode: "USE_GLOBAL"
@@ -29678,7 +29717,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 0b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -29692,7 +29733,7 @@
 		{
 			dependencies: ["0D70725FEAF0DC7B"]
 			description: ["A mythical creature from the cold and frozen wastelands. It is often angered by the slaughtering of small and defenseless animals."]
-			entity_vis_size: 1.25f
+			entity_vis_size: 2.0f
 			hide_dependency_lines: true
 			id: "067237DD7132D829"
 			rewards: [{
@@ -29704,6 +29745,7 @@
 				advancement: "born_in_chaos_v1:wrong_santa"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:krampus"
 					idle_mode: "USE_GLOBAL"
@@ -29712,7 +29754,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 1b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -29732,7 +29776,7 @@
 				""
 				"&4It is unknown whether the multiple sightings of Sir Pumpkinhead are the same entity, a weaker entity than Lord Pumpkinhead, or one of 'His' avatars. I believe they're avatars, though. I should hunt one of these as my contribution to the festivities. We'll have a night of drinking once I'm back."
 			]
-			entity_vis_size: 1.2f
+			entity_vis_size: 2.0f
 			hide_dependency_lines: true
 			id: "410C0B331F8A12F2"
 			rewards: [{
@@ -29744,6 +29788,7 @@
 				advancement: "born_in_chaos_v1:pumpkin_sir"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:lord_pumpkinhead"
 					idle_mode: "USE_GLOBAL"
@@ -29752,7 +29797,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 0b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -29770,7 +29817,7 @@
 				""
 				"It can take possession of your enemies, strengthening them considerably. It makes them move much faster and hit a lot harder, but on their own, these spirits are quite weak. An exorcism through death is needed to get them out of someone. The condition is lethal."
 			]
-			entity_vis_size: 1.0f
+			entity_vis_size: 1.5f
 			hide_dependency_lines: true
 			id: "2DC88F1D0EDBD7B7"
 			rewards: [
@@ -29799,6 +29846,7 @@
 				advancement: "born_in_chaos_v1:exorcism"
 				criterion: ""
 				ftbquestsentityvis_icon: {
+					cycle_seconds: 0.0f
 					enabled: 1b
 					entity: "born_in_chaos_v1:spiritof_chaos"
 					idle_mode: "USE_GLOBAL"
@@ -29807,7 +29855,9 @@
 					rotation: 0.0f
 					silhouette_mode: "NONE"
 					size: 1.0f
+					slim_arms: 0b
 					spin_mode: "USE_GLOBAL"
+					tag_cycle_mode: "USE_GLOBAL"
 					use_as_quest_icon: 0b
 					walk_mode: "USE_GLOBAL"
 				}
@@ -30517,13 +30567,17 @@
 				{
 					entity: "minecraft:zombie"
 					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
 					entity_vis_idle_mode: "USE_GLOBAL"
 					entity_vis_offset_x: 0.0f
 					entity_vis_offset_y: 0.0f
 					entity_vis_rotation: 0.0f
 					entity_vis_silhouette_mode: "NONE"
 					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
 					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
 					entity_vis_use_as_quest_icon: false
 					entity_vis_walk_mode: "USE_GLOBAL"
 					icon: "minecraft:zombie_head"
@@ -30534,13 +30588,17 @@
 				{
 					entity: "minecraft:skeleton"
 					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
 					entity_vis_idle_mode: "USE_GLOBAL"
 					entity_vis_offset_x: 0.0f
 					entity_vis_offset_y: 0.0f
 					entity_vis_rotation: 0.0f
 					entity_vis_silhouette_mode: "NONE"
 					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
 					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
 					entity_vis_use_as_quest_icon: false
 					entity_vis_walk_mode: "USE_GLOBAL"
 					icon: "minecraft:skeleton_skull"
@@ -32225,9 +32283,13 @@
 		{
 			dependencies: ["4C76FB98A8040661"]
 			description: [
+				"When the heater is fueled and the Thermae is filled with crushed zinc, it will create liquid zinc mixture."
+				""
 				"Using the Thermae, a dense metal block can be formed by placing a copper block in the hot dipping bath above the Thermae. A galvanized iron block must be inserted inside the Thermae. With enough liquid zinc mixture contained inside, the galvanization process will start, melting and alloying the copper and galvanized iron blocks."
 				""
 				"Copper Block Above + Galvanized Iron Block Inside + 1000mb of Liquid Zinc Mixture = Dense Metal Block"
+				""
+				"&lThere must be 1000mb of liquid zinc mixture in the Thermae for the reaction to work."
 			]
 			entity_vis_size: 1.0f
 			id: "34E7DCC3F4492CEA"
@@ -32250,6 +32312,8 @@
 				"When the heater is fueled and the Thermae is filled with crushed zinc, it will create liquid zinc mixture."
 				""
 				"Then, when the Thermae contains over 1000mb of liquid zinc mixture, place an iron block in the dipping bath of the Thermae, one block right above the Thermae to galvanize the block of iron."
+				""
+				"&lThere must be 1000mb of liquid zinc mixture in the Thermae for the reaction to work."
 				"{@pagebreak}"
 				"18 Crushed Zinc in Thermae + Lava in Heater = Liquid Zinc Mixture."
 				""
@@ -32600,7 +32664,11 @@
 				""
 				"&2How fascinating! We have found a method of entering a digital subspace we have intuitively named the Cyberspace, via an odd terminal-looking portal apparatus, though we are not fully sure of its inner workings."
 				""
-				"&2While this dimension is quite boring, containing mostly flat space, it may prove useful to build complex machinery in it or to use it for travels."
+				"&2While this dimension is quite boring, containing mostly flat space, it may prove useful to build complex machinery in it or to use it for travels. We have set up both a public cyberspace and a private cyberspace divided amongst humanity."
+				"{@pagebreak}"
+				"&2To access cyberspace, a virtual machine must be built, consisting of a 3x3 array of virtual machine casing blocks with 4 virtual machine casing on top at the center of each 3x3 side with a virtual machine core at the center, followed by a ring of 8 casings in a 3x3 shape with a hole in the middle at the top. A wrench is needed to assemble the machine."
+				"{@pagebreak}"
+				"&a(While in Cyberspace, you can leave Cyberspace with a keybind defaulted to C.)"
 			]
 			entity_vis_size: 1.0f
 			id: "6234E7A18A669E0B"
@@ -32611,11 +32679,36 @@
 			}]
 			size: 1.2d
 			subtitle: "Digital Subspace"
-			tasks: [{
-				id: "61987BBDFC97F5F8"
-				item: "cyberspace:terminal"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "61987BBDFC97F5F8"
+					item: "cyberspace:terminal"
+					type: "item"
+				}
+				{
+					id: "45ADB74A85D7873D"
+					item: "cyberspace:virtual_machine_core"
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "1BF3338F33AA2C07"
+					item: "cyberspace:virtual_machine_casing"
+					type: "item"
+				}
+				{
+					id: "6BDC436012519C78"
+					item: {
+						Count: 1
+						id: "cyberspace:wrench"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cyberspace"
 			x: -24.0d
 			y: 15.2d
 		}
@@ -32637,7 +32730,7 @@
 			}]
 			tasks: [{
 				id: "10FDACF3BC60AC52"
-				item: "cyberspace:carbon_fiber_mesh"
+				item: "cyberspace:graphene_mesh"
 				type: "item"
 			}]
 			x: -23.0d
